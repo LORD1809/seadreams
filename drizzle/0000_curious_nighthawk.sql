@@ -1,0 +1,30 @@
+CREATE TABLE `bookings` (
+	`id` integer PRIMARY KEY AUTOINCREMENT NOT NULL,
+	`booking_id` text NOT NULL,
+	`guest_name` text NOT NULL,
+	`guest_phone` text NOT NULL,
+	`guest_email` text DEFAULT '' NOT NULL,
+	`charter_date` text NOT NULL,
+	`start_time` text NOT NULL,
+	`duration_hours` integer NOT NULL,
+	`guest_count` integer NOT NULL,
+	`occasion` text DEFAULT 'Leisure cruise' NOT NULL,
+	`notes` text DEFAULT '' NOT NULL,
+	`yacht` text DEFAULT 'Sea Dreams — 60 ft' NOT NULL,
+	`location` text DEFAULT 'Dubai Harbour' NOT NULL,
+	`status` text DEFAULT 'pending' NOT NULL,
+	`total_aed` real DEFAULT 0 NOT NULL,
+	`commission_aed` real DEFAULT 0 NOT NULL,
+	`paid_aed` real DEFAULT 0 NOT NULL,
+	`admin_notes` text DEFAULT '' NOT NULL,
+	`sheet_row` integer,
+	`sheet_sync` text DEFAULT 'queued' NOT NULL,
+	`sheet_error` text DEFAULT '' NOT NULL,
+	`crew_alert` text DEFAULT 'queued' NOT NULL,
+	`customer_alert` text DEFAULT 'queued' NOT NULL,
+	`created_at` text DEFAULT CURRENT_TIMESTAMP NOT NULL,
+	`confirmed_at` text,
+	`updated_at` text DEFAULT CURRENT_TIMESTAMP NOT NULL
+);
+--> statement-breakpoint
+CREATE UNIQUE INDEX `bookings_booking_id_unique` ON `bookings` (`booking_id`);

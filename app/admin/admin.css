@@ -1,0 +1,176 @@
+.adminPage, .adminLogin, .adminLoading { min-height: 100vh; color: #13222c; background: #f1f3f4; font-family: var(--sans); }
+.adminKicker { color: #b28e53; font-size: 8px; font-weight: 800; letter-spacing: .17em; text-transform: uppercase; }
+.adminMiniMark { width: 42px; height: 42px; display: grid; place-items: center; flex: 0 0 auto; color: #efd8aa; border: 1px solid rgba(239,216,170,.5); font: 400 14px/1 Georgia, serif; letter-spacing: .06em; }
+.adminLoading { display: grid; place-items: center; align-content: center; gap: 14px; color: #66747d; font-size: 12px; }
+.adminLoading .adminMiniMark { color: #0a2638; border-color: #c2a267; }
+
+.adminLogin { display: grid; place-items: center; padding: 24px; background: #071d2d; }
+.adminLogin > section { width: min(470px, 100%); padding: 48px; background: #fffdf8; box-shadow: 0 30px 90px rgba(0,0,0,.28); }
+.adminLogin .adminMiniMark { margin-bottom: 28px; color: #0a2638; border-color: #c2a267; }
+.adminLogin h1 { margin: 7px 0 15px; color: #071d2d; font: 400 42px/.98 Georgia, serif; letter-spacing: -.04em; }
+.adminLogin > section > p:not(.adminKicker) { margin: 0 0 27px; color: #6d777d; font-size: 13px; line-height: 1.7; }
+.adminLogin form label { display: block; color: #5b6870; font-size: 9px; font-weight: 760; letter-spacing: .08em; text-transform: uppercase; }
+.adminLogin input { width: 100%; height: 49px; margin-top: 8px; padding: 0 13px; color: #13222c; background: #fff; border: 1px solid rgba(19,34,44,.18); outline: none; }
+.adminLogin input:focus { border-color: #c2a267; box-shadow: 0 0 0 3px rgba(194,162,103,.12); }
+.adminLogin form button { width: 100%; min-height: 50px; margin-top: 14px; color: #fff; background: #071d2d; border: 0; cursor: pointer; font-size: 10px; font-weight: 780; letter-spacing: .1em; text-transform: uppercase; }
+.adminLogin form small { min-height: 26px; display: block; padding-top: 9px; color: #a13d3d; font-size: 10px; text-align: center; }
+.adminLogin > section > a { display: block; margin-top: 15px; color: #68747b; font-size: 10px; text-align: center; }
+
+.adminPage { display: grid; grid-template-columns: 250px minmax(0, 1fr); }
+.adminSidebar { position: sticky; top: 0; height: 100vh; padding: 26px 18px 22px; display: flex; flex-direction: column; color: rgba(255,255,255,.68); background: #071d2d; }
+.adminBrand { padding: 0 9px 26px; display: flex; align-items: center; gap: 11px; border-bottom: 1px solid rgba(255,255,255,.11); }
+.adminBrand > span:last-child { display: flex; flex-direction: column; gap: 5px; }
+.adminBrand strong { color: #fff; font: 400 14px/1 Georgia, serif; letter-spacing: .14em; }
+.adminBrand small { color: rgba(255,255,255,.42); font-size: 7px; letter-spacing: .14em; text-transform: uppercase; }
+.adminSidebar nav { padding: 25px 0; display: flex; flex-direction: column; gap: 5px; }
+.adminSidebar nav button { min-height: 45px; padding: 0 13px; display: flex; align-items: center; gap: 12px; color: rgba(255,255,255,.61); background: transparent; border: 0; cursor: pointer; font-size: 11px; text-align: left; }
+.adminSidebar nav button > span { width: 18px; color: #c5a46a; font-size: 15px; text-align: center; }
+.adminSidebar nav button b { min-width: 20px; height: 20px; margin-left: auto; display: grid; place-items: center; color: #071d2d; background: #ead4a7; border-radius: 10px; font-size: 8px; }
+.adminSidebar nav button:hover, .adminSidebar nav button.active { color: #fff; background: rgba(255,255,255,.08); }
+.connectionBox { margin-top: auto; padding: 16px 14px; background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.09); }
+.connectionBox > span { display: block; margin-bottom: 14px; color: #c7a668; font-size: 7px; font-weight: 780; letter-spacing: .14em; text-transform: uppercase; }
+.connectionBox p { margin: 10px 0 0; display: flex; align-items: center; gap: 8px; font-size: 8px; }
+.connectionBox p i { width: 6px; height: 6px; border-radius: 50%; }
+.connectionBox p i.online { background: #60bd83; box-shadow: 0 0 0 3px rgba(96,189,131,.12); }
+.connectionBox p i.waiting { background: #d0a857; box-shadow: 0 0 0 3px rgba(208,168,87,.12); }
+.connectionBox p b { margin-left: auto; color: rgba(255,255,255,.42); font-size: 7px; font-weight: 600; text-transform: uppercase; }
+.adminLogout { margin-top: 12px; padding: 12px; color: rgba(255,255,255,.48); background: none; border: 0; cursor: pointer; font-size: 9px; text-align: left; }
+
+.adminMain { min-width: 0; padding: 40px 42px 60px; }
+.adminTopbar { display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+.adminTopbar > div:first-child > span { color: #758087; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+.adminTopbar h1 { margin: 6px 0 0; color: #071d2d; font: 400 34px/1 Georgia, serif; }
+.adminTopbar > div:last-child { display: flex; gap: 10px; }
+.adminTopbar button, .adminTopbar a { min-height: 43px; padding: 0 16px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid rgba(19,34,44,.15); cursor: pointer; font-size: 9px; font-weight: 760; letter-spacing: .06em; text-transform: uppercase; }
+.adminTopbar button { color: #49575f; background: #fff; }
+.adminTopbar .adminAddButton { color: #fff; background: #0b2b3e; border-color: #0b2b3e; }
+.adminTopbar .adminAlertButton.enabled { color: #286640; background: #eaf5ed; border-color: #bddbc6; }
+.adminTopbar button:disabled { cursor: wait; opacity: .58; }
+.adminTopbar a { color: #fff; background: #0b2b3e; border-color: #0b2b3e; }
+.adminBanner { margin: 18px 0 0; padding: 13px 16px; color: #8b3f3f; background: #fff1f1; border: 1px solid #ebcaca; font-size: 10px; line-height: 1.5; }
+.adminSummary { margin-top: 30px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.adminSummary article { min-height: 145px; padding: 23px; background: #fff; border: 1px solid rgba(19,34,44,.09); }
+.adminSummary span, .adminSummary small { display: block; }
+.adminSummary span { color: #6f7a81; font-size: 8px; font-weight: 770; letter-spacing: .09em; text-transform: uppercase; }
+.adminSummary strong { display: block; margin: 18px 0 8px; color: #0a2638; font: 400 38px/1 Georgia, serif; }
+.adminSummary small { color: #9aa1a5; font-size: 8px; }
+
+.bookingPanel { margin-top: 18px; background: #fff; border: 1px solid rgba(19,34,44,.09); }
+.panelHeader { min-height: 94px; padding: 21px 24px; display: flex; align-items: center; justify-content: space-between; gap: 22px; border-bottom: 1px solid rgba(19,34,44,.09); }
+.panelHeader .adminKicker { margin: 0; }
+.panelHeader h2 { margin: 7px 0 0; color: #0a2638; font: 400 25px/1 Georgia, serif; }
+.panelHeader > label { width: min(310px, 42%); height: 42px; padding: 0 12px; display: flex; align-items: center; gap: 8px; background: #f7f8f8; border: 1px solid rgba(19,34,44,.11); }
+.panelHeader > label span { color: #9aa1a5; }
+.panelHeader input { width: 100%; height: 100%; background: transparent; border: 0; outline: 0; font-size: 10px; }
+.adminTableWrap { overflow-x: auto; }
+.adminTableWrap table { width: 100%; border-collapse: collapse; }
+.adminTableWrap th { padding: 14px 18px; color: #859096; background: #f7f8f8; border-bottom: 1px solid rgba(19,34,44,.08); font-size: 7px; font-weight: 770; letter-spacing: .1em; text-align: left; text-transform: uppercase; }
+.adminTableWrap td { padding: 17px 18px; border-bottom: 1px solid rgba(19,34,44,.075); color: #526069; font-size: 10px; }
+.adminTableWrap tbody tr { cursor: pointer; transition: background-color .15s ease; }
+.adminTableWrap tbody tr:hover { background: #fbfaf6; }
+.adminTableWrap td strong, .adminTableWrap td small { display: block; }
+.adminTableWrap td strong { color: #1b2b35; font-size: 10px; font-weight: 680; }
+.adminTableWrap td small { margin-top: 5px; color: #92999d; font-size: 8px; }
+.adminTableWrap td:last-child button { color: #b28f55; background: none; border: 0; cursor: pointer; }
+.manageButton { padding: 7px 10px; border: 1px solid rgba(178,143,85,.35) !important; font-size: 7px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.sourceBadge { display: inline-flex; width: fit-content; padding: 6px 9px; border-radius: 12px; font-size: 7px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
+.sourceBadge.website { color: #315e79; background: #e6f2f8; }
+.sourceBadge.manual { color: #715d30; background: #f4eddd; }
+.statusBadge { display: inline-flex !important; width: fit-content; padding: 6px 9px; border-radius: 12px; font-size: 7px !important; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
+.statusBadge.pending { color: #8b6622; background: #fff3d9; }
+.statusBadge.confirmed { color: #34704b; background: #e2f4e8; }
+.statusBadge.cancelled { color: #914444; background: #f8e5e5; }
+.adminEmpty { min-height: 270px; padding: 50px; display: grid; place-items: center; align-content: center; color: #9aa1a5; text-align: center; }
+.adminEmpty > span { color: #c4a266; font-size: 36px; }
+.adminEmpty h3 { margin: 10px 0 6px; color: #263943; font: 400 22px/1 Georgia, serif; }
+.adminEmpty p { margin: 0; font-size: 10px; }
+
+.drawerBackdrop { position: fixed; z-index: 50; inset: 0; background: rgba(4,17,27,.52); border: 0; cursor: default; }
+.bookingDrawer { position: fixed; z-index: 51; top: 0; right: 0; width: min(540px, 100%); height: 100vh; overflow-y: auto; color: #14232c; background: #f8f8f6; box-shadow: -20px 0 60px rgba(0,0,0,.22); }
+.bookingDrawer > header { min-height: 92px; padding: 22px 25px; display: flex; align-items: center; justify-content: space-between; background: #fff; border-bottom: 1px solid rgba(19,34,44,.1); }
+.bookingDrawer header h2 { margin: 7px 0 0; color: #092437; font: 400 24px/1 Georgia, serif; }
+.bookingDrawer header > button { color: #7b858a; background: none; border: 0; cursor: pointer; font: 27px/1 Georgia, serif; }
+.drawerContent { padding: 21px; }
+.guestCard { padding: 19px; display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 13px; background: #fff; border: 1px solid rgba(19,34,44,.09); }
+.guestCard > span:first-child { width: 48px; height: 48px; display: grid; place-items: center; color: #c4a66e; background: #09283b; border-radius: 50%; font: 400 15px/1 Georgia, serif; }
+.guestCard h3 { margin: 0 0 6px; color: #102a3a; font: 400 20px/1 Georgia, serif; }
+.guestCard a { display: block; margin-top: 3px; color: #758087; font-size: 9px; }
+.detailGrid { margin-top: 14px; display: grid; grid-template-columns: 1fr 1fr; background: #fff; border: 1px solid rgba(19,34,44,.09); }
+.detailGrid > div { min-height: 74px; padding: 16px; border-right: 1px solid rgba(19,34,44,.08); border-bottom: 1px solid rgba(19,34,44,.08); }
+.detailGrid > div:nth-child(even) { border-right: 0; }
+.detailGrid > div:nth-last-child(-n + 2) { border-bottom: 0; }
+.detailGrid span, .requestNote > span, .manualAlerts > span { display: block; margin-bottom: 7px; color: #90999e; font-size: 7px; font-weight: 770; letter-spacing: .1em; text-transform: uppercase; }
+.detailGrid strong { color: #273944; font-size: 10px; font-weight: 650; text-transform: capitalize; }
+.requestNote, .manualAlerts { margin-top: 14px; padding: 17px; background: #fff; border: 1px solid rgba(19,34,44,.09); }
+.requestNote p { margin: 0; color: #66737a; font-size: 11px; line-height: 1.7; }
+.bookingEditForm { margin-top: 14px; padding: 19px; background: #fff; border: 1px solid rgba(19,34,44,.09); }
+.bookingEditForm h3 { margin: 0 0 17px; color: #123044; font: 400 20px/1 Georgia, serif; }
+.drawerFormGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.bookingEditForm label { display: block; margin-bottom: 12px; color: #6c787f; font-size: 8px; font-weight: 740; letter-spacing: .07em; text-transform: uppercase; }
+.bookingEditForm input, .bookingEditForm textarea, .bookingEditForm select { width: 100%; margin-top: 7px; padding: 0 10px; color: #1b2e39; background: #fafafa; border: 1px solid rgba(19,34,44,.14); outline: 0; font-size: 10px; }
+.bookingEditForm input, .bookingEditForm select { height: 41px; }
+.bookingEditForm textarea { min-height: 72px; padding-top: 10px; resize: vertical; }
+.bookingEditForm input:focus, .bookingEditForm textarea:focus, .bookingEditForm select:focus { border-color: #c2a267; box-shadow: 0 0 0 3px rgba(194,162,103,.1); }
+.bookingEditForm .formFull { grid-column: 1 / -1; }
+.bookingEditForm .formSubheading { margin-top: 24px; padding-top: 20px; border-top: 1px solid rgba(19,34,44,.09); }
+.bookingEditForm label > strong { height: 41px; margin-top: 7px; padding: 0 10px; display: flex; align-items: center; color: #163347; background: #f4f1e9; border: 1px solid rgba(19,34,44,.08); font-size: 11px; }
+.drawerActions { display: flex; flex-wrap: wrap; gap: 8px; }
+.drawerActions button { min-height: 41px; padding: 0 14px; color: #1f3442; background: #fff; border: 1px solid rgba(19,34,44,.18); cursor: pointer; font-size: 8px; font-weight: 780; letter-spacing: .06em; text-transform: uppercase; }
+.drawerActions .confirmButton { color: #fff; background: #2d7b4d; border-color: #2d7b4d; }
+.drawerActions .cancelButton { color: #9a3f3f; }
+.drawerActions button:disabled { cursor: wait; opacity: .6; }
+.drawerNotice { margin: 12px 0 0; padding: 12px 15px; color: #476552; background: #edf6ef; border: 1px solid #cfe4d4; font-size: 9px; line-height: 1.5; }
+.formInlineError { margin: 0 0 13px; padding: 11px 13px; color: #8b3f3f; background: #fff1f1; border: 1px solid #ebcaca; font-size: 9px; line-height: 1.5; }
+.manualBookingIntro { padding: 18px; background: #f4f1e9; border: 1px solid rgba(178,142,83,.2); }
+.manualBookingIntro strong { color: #173246; font: 400 18px/1.1 Georgia, serif; }
+.manualBookingIntro p { margin: 9px 0 0; color: #69767d; font-size: 10px; line-height: 1.65; }
+.manualBookingForm { margin-top: 14px; }
+.deleteBookingBox { margin-top: 14px; padding: 17px; display: flex; align-items: center; justify-content: space-between; gap: 20px; background: #fff7f7; border: 1px solid #efd1d1; }
+.deleteBookingBox span { display: block; color: #973f3f; font-size: 8px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+.deleteBookingBox p { max-width: 300px; margin: 6px 0 0; color: #7d6969; font-size: 9px; line-height: 1.5; }
+.deleteBookingBox button { min-height: 39px; padding: 0 12px; flex: 0 0 auto; color: #fff; background: #9d4242; border: 0; cursor: pointer; font-size: 7px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
+.deleteBookingBox button:disabled { cursor: wait; opacity: .6; }
+.manualAlerts { display: flex; flex-direction: column; gap: 8px; }
+.manualAlerts a { padding: 11px 13px; color: #fff; background: #157742; font-size: 9px; font-weight: 700; text-align: center; }
+.bookingToast { position: fixed; z-index: 70; right: 24px; bottom: 24px; width: min(370px, calc(100vw - 32px)); padding: 21px 52px 21px 21px; color: #f7f2e8; background: rgba(7,29,45,.97); border: 1px solid rgba(197,164,106,.55); box-shadow: 0 20px 55px rgba(0,0,0,.24); backdrop-filter: blur(16px); }
+.bookingToast h2 { margin: 7px 0 6px; color: #fff; font: 400 23px/1.05 Georgia, serif; }
+.bookingToast p { margin: 0 0 15px; color: rgba(255,255,255,.65); font-size: 10px; line-height: 1.6; }
+.bookingToast > button:last-child { min-height: 38px; padding: 0 13px; color: #071d2d; background: #efd8aa; border: 0; cursor: pointer; font-size: 8px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.bookingToast .bookingToastClose { position: absolute; top: 10px; right: 11px; width: 30px; height: 30px; color: rgba(255,255,255,.58); background: transparent; border: 0; cursor: pointer; font-size: 20px; }
+
+@media (max-width: 1040px) {
+  .adminPage { grid-template-columns: 210px minmax(0, 1fr); }
+  .adminMain { padding: 34px 28px 50px; }
+  .adminSummary { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 760px) {
+  .adminPage { display: block; }
+  .adminSidebar { position: static; width: 100%; height: auto; padding: 16px; }
+  .adminBrand { padding-bottom: 16px; }
+  .adminSidebar nav { padding: 14px 0 4px; display: grid; grid-template-columns: 1fr 1fr; }
+  .connectionBox, .adminLogout { display: none; }
+  .adminMain { padding: 25px 16px 40px; }
+  .adminTopbar { align-items: flex-start; flex-direction: column; }
+  .adminTopbar > div:last-child { width: 100%; }
+  .adminTopbar > div:last-child { flex-wrap: wrap; }
+  .adminTopbar button, .adminTopbar a { flex: 1 1 30%; }
+  .adminSummary { gap: 9px; }
+  .adminSummary article { min-height: 125px; padding: 17px; }
+  .adminSummary strong { font-size: 31px; }
+  .panelHeader { align-items: flex-start; flex-direction: column; }
+  .panelHeader > label { width: 100%; }
+  .adminTableWrap table { min-width: 940px; }
+  .adminLogin > section { padding: 36px 25px; }
+  .bookingToast { right: 16px; bottom: 16px; }
+}
+
+@media (max-width: 480px) {
+  .adminSummary { grid-template-columns: 1fr; }
+  .drawerContent { padding: 13px; }
+  .guestCard { grid-template-columns: 44px 1fr; }
+  .guestCard .statusBadge { grid-column: 2; }
+  .drawerFormGrid { grid-template-columns: 1fr; }
+  .bookingEditForm .formFull { grid-column: auto; }
+  .deleteBookingBox { align-items: stretch; flex-direction: column; }
+}
